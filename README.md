@@ -1,16 +1,14 @@
-# React + Vite
+# Saree Boutique – Week 2 UI Planning
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This folder contains the Week 2 planning deliverables for the E-Commerce Saree Boutique topic.
 
-Currently, two official plugins are available:
+## Included
+- `plan.md` – planned pages and UI components
+- `docs/` – three separate low-fidelity wireframe images
+- `reference/` – supplied ShopEase example screenshots for reference
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Scope
+Planning and wireframes only. This is not a completed website and does not include working cart, login, checkout, backend, or payment functionality.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## GitHub
+Create a repository and upload the contents of this folder. Keep the `docs` and `reference` folders so the images remain organized.
